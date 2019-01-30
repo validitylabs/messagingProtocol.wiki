@@ -65,8 +65,8 @@ Note: You may have to restart cmd/Powershell or refresh your environment (`refre
 
 ## Prepping Node 11.X
 
-7. Run: `npm install --global windows-build-tools`
-8. Run: `npm install --global yarn`
+7. Run: `npm install --global yarn`
+8. Run: `npm install --global windows-build-tools`
 
 At this point, `yarn install` should run successfully. 
 
