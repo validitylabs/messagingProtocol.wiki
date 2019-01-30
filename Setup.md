@@ -67,6 +67,7 @@ Note: You may have to restart cmd/Powershell or refresh your environment (`refre
 
 7. Run: `npm install --global yarn`
 8. Run: `npm install --global windows-build-tools`
+    Note: step #8 needs to be executed under an administrative permissioned powershell or cmd prompt
 
 At this point, `yarn install` should run successfully. 
 
