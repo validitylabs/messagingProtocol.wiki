@@ -10,6 +10,7 @@
 # PrivateKeyGeneration
 
 1. Navigate to [Vanity ETH](https://vanity-eth.tk/) to quickly create a `testnet` Ethereum key pair value. 
+    * Note: Use Chrome or Firefox if your OS is Windows. IE11 and Microsoft Edge will receive an error
 2. Scroll to the bottom, click `generate`
 3. Click to show and access the `private key` value
 4. Copy both the public address and private key into the `.secrets.json` file
