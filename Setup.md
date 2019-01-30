@@ -46,20 +46,18 @@ Required software packages:
 * Node (using [NVM](https://github.com/coreybutler/nvm-windows) to install and manage node versions)
 * Windows Build Tools
 * Visual Studio Code (recommended or your IDE of choice)
-* solc (Solidity Compiler)
 
 ## Instructions:
 
 1. Install: [Chocolatey](https://chocolatey.org/install)
-2. Install [solc](https://www.codeooze.com/blockchain/solc-hello-world/)
-3. Install [VS Code](https://code.visualstudio.com/download)
+2. Install [VS Code](https://code.visualstudio.com/download)
 
 Open up PowerShell or cmd:
 
-4. Run: `choco install git.install`
-5. Run: `choco install nvm` 
-6. Run: `nvm install 11.3`
-7. Run: `nvm use 11.3`
+3. Run: `choco install git.install`
+4. Run: `choco install nvm` 
+5. Run: `nvm install 11.3`
+6. Run: `nvm use 11.3`
 
 Verify node is working via: `node --version`.
 
@@ -67,8 +65,8 @@ Note: You may have to restart cmd/Powershell or refresh your environment (`refre
 
 ## Prepping Node 11.X
 
-8. Run: `npm install --global windows-build-tools`
-9. Run: `npm install --global yarn`
+7. Run: `npm install --global windows-build-tools`
+8. Run: `npm install --global yarn`
 
 At this point, `yarn install` should run successfully. 
 
